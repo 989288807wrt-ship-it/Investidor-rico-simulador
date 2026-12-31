@@ -1,0 +1,41 @@
+# Investidor-rico-simulador<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Investidor Rico Simulador</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; color: #1a1a1a; background: #f6f7f9; }
+    header { background: #0b3d2e; color: #fff; padding: 16px 24px; display: flex; justify-content: space-between; align-items: center; }
+    nav a { color: #fff; margin-left: 16px; text-decoration: none; }
+    .hero { text-align: center; padding: 56px 24px; }
+    .hero h1 { font-size: 32px; margin: 0 0 12px; }
+    .btn { display: inline-block; background: #1d9e75; color: #fff; padding: 12px 24px; border-radius: 8px; text-decoration: none; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; padding: 0 24px 48px; max-width: 960px; margin: 0 auto; }
+    .card { background: #fff; border-radius: 12px; padding: 20px; }
+    footer { text-align: center; font-size: 12px; color: #666; padding: 24px; }
+  </style>
+</head>
+<body>
+  <header>
+    <strong>Investidor Rico Simulador</strong>
+    <nav>
+      <a href="#">Simulador</a>
+      <a href="#">Comparador</a>
+      <a href="#">Carteira</a>
+      <a href="#">Premium</a>
+    </nav>
+  </header>
+  <section class="hero">
+    <h1>Descubra quanto seu dinheiro pode render</h1>
+    <p>Simule juros compostos, renda fixa, FIIs, ações e monte sua carteira.</p>
+    <a class="btn" href="#">Simular grátis</a>
+  </section>
+  <section class="cards">
+    <div class="card"><h3>Simulador grátis</h3><p>Juros compostos com aporte mensal.</p></div>
+    <div class="card"><h3>Comparador</h3><p>Compare ativos com o Ibovespa e o S&P 500.</p></div>
+    <div class="card"><h3>Premium</h3><p>FIIs, ETFs, ações americanas e renda fixa completa.</p></div>
+  </section>
+  <footer>Simulações apenas ilustrativas. Não é recomendação de investimento.</footer>
+</body>
+</html>
